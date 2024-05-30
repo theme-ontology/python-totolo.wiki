@@ -7,4 +7,4 @@ totolo
 - [Discussions](https://github.com/theme-ontology/python-totolo/discussions)
 
 ### Resources
-- [PyPi](https://pypi.org/project/totolo/)
+- [totolo on PyPi](https://pypi.org/project/totolo/)
