@@ -12,16 +12,17 @@ python-totolo   https://github.com/theme-ontology/python-totolo
 To learn more about python usage, follow the github link.
 
 The following commands are provided:
-  to-mergelist        (not installed)
-  to-mergefiles       (not installed)
-  to-help             (not installed)
+  to-makelist
+  to-mergelist
+  to-mergefiles
+  to-help
 Use "command -h" to find out more about each.
 
 Happy Theming!
 MO\PS
 ```
 
-## A helpful reminder
+## Utility to make lists as excel sheets
 
 ```
 $ to-makelist -h
@@ -43,4 +44,43 @@ options:
   -a, --ancestors    also include parents/ancestors of selected objects
 
 This utility is provided as a command line script. Example: "to-makelist ./ontology/notes". mydata.xlsx -d theme1 theme2
+```
+
+## Utility to merge excel sheet of changes into a local ontology
+
+```
+$ to-mergelist -h
+usage: to-mergelist [-h] [--dryrun] path_changes path_ontology
+
+Merge an excel sheet of changes into a theme ontology directory. The first row should contain column headers, including: sid, weight, theme, motivation, revised theme, revised weight, revised
+motivation, revised capacity, action.
+
+positional arguments:
+  path_changes   Path to the Excel sheet with changes.
+  path_ontology  Path to the ontology.
+
+options:
+  -h, --help     show this help message and exit
+  --dryrun       Read and report on stdout, but do not write changes to ontology.
+
+This utility is provided as a command line script. Example: "to-mergelist mydata.xlsx ./ontology/notes".
+```
+
+## Utility to merge one or more local ontologies together
+
+```
+$ to-mergefiles -h
+usage: to-mergefiles [-h] [--dryrun] [--reorder] [paths ...]
+
+Merge a number of files, or a number of dirs.
+
+positional arguments:
+  paths       One or more paths. The paths must all point to files, or all point to dirs.
+
+options:
+  -h, --help  show this help message and exit
+  --dryrun    Read and report on stdout, but do not write changes to final path.
+  --reorder   If set, reorder the entries in each file alphabetically.
+
+This utility is provided as a command line script. Example: "to-mergefiles file1 file2 fileN".
 ```
