@@ -22,7 +22,7 @@ Happy Theming!
 MO\PS
 ```
 
-## Utility to make lists as excel sheets
+## Utility to make lists as spreadsheets
 
 ```
 $ to-makelist -h
