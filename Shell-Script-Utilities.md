@@ -84,3 +84,32 @@ options:
 
 This utility is provided as a command line script. Example: "to-mergefiles file1 file2 fileN".
 ```
+
+## Utility to write project contents to JSON
+
+```
+to-makejson -h
+usage: to-makejson [-h] [-p PATH] [--verbosity VERBOSITY] [-v VERSION] [-t] [-s] [-c] [source ...]
+
+Output a version of the ontology as json. Use -t -s -c to select themes, stories, and/or collections respectively. If none of
+these flags are given, all will be included.
+
+positional arguments:
+  source                Paths to include or version to download. If a single argument matching tag pattern vYYYY.MM is given,
+                        it will be interpreted as a version. Otherwise the arguments will be treated as one or more local
+                        paths.
+
+options:
+  -h, --help            show this help message and exit
+  -p PATH, --path PATH  Path to the ontology.
+  --verbosity VERBOSITY
+                        Which fields to include. 'official': (default) include fields for official release. 'all': include all
+                        fields.
+  -v VERSION, --version VERSION
+                        Named version to use. If not specified the latest version of the master branch will be used.
+  -t                    Include themes.
+  -s                    Include stories.
+  -c                    Include collections.
+
+This utility is provided as a command line script. Example: "to-makejson v2025.04 -tsc > ontology_v202404.json"
+```
