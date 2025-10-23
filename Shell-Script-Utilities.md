@@ -43,7 +43,7 @@ options:
   -d, --descendants  also include children/descendants of selected objects
   -a, --ancestors    also include parents/ancestors of selected objects
 
-This utility is provided as a command line script. Example: "to-makelist ./ontology/notes". mydata.xlsx -d theme1 theme2
+This utility is provided as a command line script. Example: "to-makelist ./ontology/notes mydata.xlsx -d theme1 theme2".
 ```
 
 ## Utility to merge excel sheet of changes into a local ontology
